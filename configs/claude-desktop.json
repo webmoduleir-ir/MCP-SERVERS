@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "webmodule-uiux-master": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://webmodule.ir/mcp/uiux-master",
+        "--header",
+        "X-API-Key:YOUR_API_KEY"
+      ]
+    },
+    "webmodule-idea-master": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://webmodule.ir/mcp/idea-master",
+        "--header",
+        "X-API-Key:YOUR_API_KEY"
+      ]
+    }
+  }
+}
