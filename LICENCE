@@ -1,0 +1,19 @@
+Copyright (c) 2026 WebModule (https://webmodule.ir). All rights reserved.
+
+This repository contains documentation, client configuration templates, and
+examples for connecting to WebModule hosted remote MCP servers.
+
+Limited Permission:
+Permission is granted solely to view, copy, and use the configuration files
+and examples in this repository for the purpose of connecting to and using
+official WebModule services at https://webmodule.ir.
+
+Restrictions:
+You may not modify, redistribute, republish, sell, or claim ownership of the
+contents of this repository, nor use the WebModule name, branding, or assets
+without prior written permission from WebModule.
+
+Proprietary Software Notice:
+The WebModule platform, hosted MCP servers, APIs, tools, and all underlying
+backend software are proprietary and closed-source. Nothing in this repository
+grants any open-source license or rights to the backend software or services.
